@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <p class="eyebrow">Arcade classic</p>
+        <h1>Snake</h1>
+        <p class="subtitle">Eat the glowing snacks, grow longer, and avoid yourself.</p>
+      </section>
+
+      <section class="game-card" aria-label="Snake game">
+        <div class="hud">
+          <div>
+            <span class="label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">Best</span>
+            <strong id="best-score">0</strong>
+          </div>
+          <div>
+            <span class="label">Speed</span>
+            <strong id="speed">1x</strong>
+          </div>
+        </div>
+
+        <div class="board-wrap">
+          <canvas id="board" width="480" height="480" aria-label="Snake game board"></canvas>
+          <div id="overlay" class="overlay">
+            <h2>Ready?</h2>
+            <p>Press Start or use an arrow key to begin.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-button" type="button">Start</button>
+          <button id="pause-button" type="button">Pause</button>
+          <button id="restart-button" type="button">Restart</button>
+        </div>
+
+        <div class="mobile-controls" aria-label="Touch controls">
+          <button type="button" data-direction="up" aria-label="Move up">↑</button>
+          <div>
+            <button type="button" data-direction="left" aria-label="Move left">←</button>
+            <button type="button" data-direction="down" aria-label="Move down">↓</button>
+            <button type="button" data-direction="right" aria-label="Move right">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="instructions">
+        <h2>How to play</h2>
+        <ul>
+          <li>Use arrow keys, WASD, or the on-screen buttons to move.</li>
+          <li>Press Space to pause or resume.</li>
+          <li>Eating food adds 10 points and slowly increases speed.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
